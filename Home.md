@@ -1,3 +1,3 @@
 Welcome to the LispZone wiki!
-[[parrylog]]
+1. [[parrylog]]
 
